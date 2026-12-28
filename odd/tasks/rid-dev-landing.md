@@ -14,9 +14,9 @@ Brand kit (source of truth for symbol, colors, fonts, copy): `/Users/rid/Proyect
 
 ## Tasks
 
-- T1 — S2-S6 — writer (gentle-ai-worker) — scaffold Next.js static site + landing page + tests + docs — commit: pending
-- T2 — S1 — writer (gentle-ai-worker) — `amplify.yml` + README deploy section — commit: pending
-- T3 — S1 — parent — create GitHub repo rid-dot-dev/rid-dev-web and push — commit: pending
+- T1 — S2-S6 — writer (gentle-ai-worker) — scaffold Next.js static site + landing page + tests + docs — done, commit: 2395ac9 (npm test 9/9, lint ok, build ok)
+- T2 — S1 — writer (gentle-ai-worker) — `amplify.yml` + README deploy section — done, commit: ad622c7 (+ README in 2395ac9)
+- T3 — S1 — parent — create GitHub repo rid-dot-dev/rid-dev-web and push — done (public, main pushed)
 - T4 — S1 — human — connect the repo in the Amplify console (GitHub OAuth) and confirm the live URL — pending
 
 ## Log
